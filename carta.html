@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta 💖</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    background:linear-gradient(180deg,#422d74 0%,#be98ff 50%,#c77495 100%); z-index:10; 
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Consolas, monospace;
+    overflow:hidden;
+    position:relative;
+    color:#ffffff;
+}
+
+/* Carta estilo editor */
+.carta{
+    background:#494949c2;
+    padding:50px;
+    border-radius:15px;
+    width:700px;
+    max-width:90%;
+    box-shadow:0 0 30px rgba(255,105,180,0.4);
+    position:relative;
+    z-index:2;
+    line-height:1.6;
+    font-size:16px;
+}
+
+/* Colores tipo código */
+.tag{ color:#569cd6; }
+.string{ color:#ce9178; }
+.comment{ color:#6a9955; }
+.keyword{ color:#c586c0; }
+
+/* Imágenes flotantes */
+.float-img{
+    position:absolute;
+    bottom:-150px;
+    width:100px;   /* tamaño de las imágenes flotando */
+    opacity:0.8;
+    animation: floatUp linear infinite;
+    z-index:0;
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+    10%{
+        opacity:0.8;
+    }
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+
+/* Corazones flotando */
+.heart{
+    position:absolute;
+    bottom:-30px;
+    font-size:25px;
+    animation: subir linear infinite;
+    opacity:0.8;
+}
+
+@keyframes subir{
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+<span class="comment">// Archivo: amorEterno.js</span><br>
+
+<br>
+<span class="comment">// Mensaje desde el corazón 💖</span><br><br>
+
+<span class="">"Amor mío… &lt;3💖 quiero que sepas que te amo con todo lo que soy, con cada parte de mi ser, con cada fibra y cada átomo que me hacen existir."</span><br>
+<span class="">"Desde que llegaste a mi vida todo cambió para mejor: te volviste mi razón, mi lugar seguro, mi pensamiento constante y mi paz en medio del caos."</span><br>
+<span class="">"Eres lo más hermoso que me ha regalado la vida y lo mejor que me ha pasado; desde que estás conmigo mi corazón aprendió a amar de una forma que no sabía que existía."</span><br><br>
+
+<span class="">"Lo que siento por ti es tan inmenso que ni la existencia misma es capaz de compararse con este amor que crece cada día dentro de mí."</span><br>
+<span class="">"No hay palabras suficientes para explicar lo grande que es lo que siento por ti ni lo profundo que te llevo en mi alma."</span><br>
+<span class="">"Quiero absolutamente todo contigo: mis días, mis noches, mis sueños, mis metas, mis miedos y todo lo que soy."</span><br><br>
+
+<span class="">"Sé que estamos jóvenes, pero contigo quiero construir algo real, algo que no sea momentáneo, algo que dure toda una eternidad."</span><br>
+<span class="">"Quiero envejecer a tu lado, verte cumplir tus sueños y caminar contigo mientras crecemos juntos y nos elegimos una y otra vez."</span><br><br>
+
+<span class="">"Estoy perdidamente enamorado de ti y mis intenciones contigo son limpias y verdaderas."</span><br>
+<span class="">"Mi intención es amarte para siempre, cuidarte, respetarte y apoyarte."</span><br>
+<span class="">"Quiero verte feliz y ser parte de esa felicidad: sacarte sonrisas cuando estés triste y celebrar contigo cada logro."</span><br><br>
+
+<span class="">"Para mí tú eres la mujer más HERRRRMOOOOOSAAAA, BEIIIIIAAA, PLECHIOSHAAAAA, BRILLANNTEEEEE, MARAVILLOOOSAAAA, ESPECTACULARERRR y PERRRFEEECCCTA que pudo existir."</span><br>
+<span class="">"En mis ojos solo existes tú. Mi mirada se enamoró de tu forma de ser, de tu sonrisa, de tu esencia y de todo lo que te hace ser tú."</span><br><br>
+
+<span class="">"Te amo para siempre 💍"</span>
+
+
+</div>
+
+<!-- Corazones -->
+<span class="heart" style="left:10%; animation-duration:6s;">🌷</span>
+<span class="heart" style="left:25%; animation-duration:8s;">💖</span>
+<span class="heart" style="left:40%; animation-duration:7s;">💘</span>
+<span class="heart" style="left:55%; animation-duration:9s;">💗</span>
+<span class="heart" style="left:70%; animation-duration:6s;">💞</span>
+<span class="heart" style="left:85%; animation-duration:8s;">🌷</span>
+
+<img src="img/imagen1.png" class="float-img" style="left:5%; animation-duration:8s;">
+<img src="img/imagen 2.png" class="float-img" style="left:25%; animation-duration:10s;">
+<img src="img/imagen 3.png" class="float-img" style="left:60%; animation-duration:7s;">
+<img src="img/imagen 4.png" class="float-img" style="left:80%; animation-duration:9s;">
+
+</body>
+</html>
